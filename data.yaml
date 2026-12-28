@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 21
+names: ['- 50- probability of horizontal flip', '- Auto-contrast via histogram equalization', '- Auto-orientation of pixel data -with EXIF-orientation stripping-', '- Random Gaussian blur of between 0 and 2 pixels', '- Random brigthness adjustment of between -50 and 0 percent', '- Random rotation of between -25 and -25 degrees', '- Resize to 640x640 -Stretch-', '- annotate- and create datasets', '- collaborate with your team on computer vision projects', '- collect - organize images', '- export- train- and deploy computer vision models', '- use active learning to improve your dataset over time', '------------------------------', 'For state of the art Computer Vision training notebooks you can use with this dataset-', 'Roboflow is an end-to-end computer vision platform that helps you', 'The dataset includes 734 images.', 'The following augmentation was applied to create 3 versions of each source image-', 'The following pre-processing was applied to each image-', 'This dataset was exported via roboflow.com on June 20- 2023 at 9-31 PM GMT', 'deer-on-roads - v1 2023-01-04 11-26am', 'visit https---github.com-roboflow-notebooks']
+
+roboflow:
+  workspace: harshith-sam-outlook-com
+  project: deer-detection-crkec-sq2es
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/harshith-sam-outlook-com/deer-detection-crkec-sq2es/1
